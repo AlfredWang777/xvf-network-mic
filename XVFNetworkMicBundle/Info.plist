@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>XVF 麦克风桥</string>
+	<key>CFBundleExecutable</key>
+	<string>XVFNetworkMic</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.voicemem0.xvf-network-mic</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>XVF 麦克风桥</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.1</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>捕获当前 Mac 播放音频，仅用作 XVF3800 回声消除的瞬时参考；不保存音频。</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>仅在启用可选链路诊断时回读虚拟麦克风电平；不保存回读音频。</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>XVFBuildManifestResource</key>
+	<string>build-manifest.json</string>
+	<key>XVFDistributionLimitation</key>
+	<string>Local ad-hoc build only; it is not Developer ID signed or Apple-notarized and is not ready for external distribution.</string>
+	<key>XVFDistributionReady</key>
+	<false/>
+</dict>
+</plist>
